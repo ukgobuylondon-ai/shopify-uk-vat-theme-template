@@ -20,3 +20,5 @@ If you need customisations for your store, such as:
 - Payment gateway integrations
 
 Feel free to get in touch! I offer tailored services for Shopify UK stores.
+---
+If you find these templates useful, feel free to check out my UK-based Shopify store for curated products.
