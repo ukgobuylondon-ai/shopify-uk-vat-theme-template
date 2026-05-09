@@ -1,0 +1,5 @@
+UK VAT Compliance Notice
+All prices displayed on this Shopify store include UK VAT at the standard rate (20%).
+For orders shipped within the UK, no additional VAT will be charged at checkout.
+For orders shipped outside the UK, VAT may be removed, but import duties and local taxes may apply.
+This template is designed for UK-based Shopify sellers to stay compliant with HMRC rules.

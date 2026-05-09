@@ -1,0 +1,27 @@
+GDPR Privacy Notice for UK Shopify Stores
+
+1.  Introduction
+This privacy notice explains how we collect, use, and protect your personal data when you use our Shopify store, in compliance with the UK GDPR and Data Protection Act 2018.
+
+2.  Who We Are
+This store is operated by UKGOBUY, based in London, United Kingdom. For all data protection enquiries, you can contact us at info@ukgobuy.co.
+
+3.  Data We Collect
+- Personal information (name, email, address, phone number) for order processing and delivery.
+- Payment details, which are processed securely by our payment providers (Shopify Payments/Stripe/PayPal).
+- Website usage data (cookies, IP address) to improve our store experience.
+
+4.  How We Use Your Data
+- To process and fulfill your orders.
+- To send order confirmations, delivery updates, and customer service communications.
+- To comply with legal obligations (tax, accounting, and consumer protection laws).
+- To improve our store and personalise your experience, with your consent where required.
+
+5.  Data Sharing
+We only share your data with trusted third parties who need it to provide our services, such as delivery couriers, payment processors, and our Shopify platform provider. All partners are required to comply with UK data protection laws.
+
+6.  Your Rights
+Under UK GDPR, you have the right to access, correct, or delete your personal data, as well as the right to object to or restrict certain processing. To exercise these rights, contact us at info@ukgobuy.co.
+
+7.  Contact
+If you have any questions about this privacy notice or our data practices, please contact us at info@ukgobuy.co.
